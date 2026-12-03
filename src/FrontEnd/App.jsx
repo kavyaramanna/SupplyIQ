@@ -1,15 +1,15 @@
 
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import DashboardLayout from "./FrontEnd/layouts/dashboardLayout";
-import Dashboard from "./FrontEnd/pages/dashboard";
-import Components from "./FrontEnd/pages/components";
-import Suppliers from "./FrontEnd/pages/suppliers";
-import BOM from "./FrontEnd/pages/bom";
-import Procurement from "./FrontEnd/pages/procurement";
-import Analytics from "./FrontEnd/pages/analytics";
-import Alerts from "./FrontEnd/pages/alerts";
-import Settings from "./FrontEnd/pages/settings";
+import DashboardLayout from "./layouts/dashboardLayout";
+import Dashboard from "./pages/dashboard";
+import Components from "./pages/components";
+import Suppliers from "./pages/suppliers";
+import BOM from "./pages/bom";
+import Procurement from "./pages/procurement";
+import Analytics from "./pages/analytics";
+import Alerts from "./pages/alerts";
+import Settings from "./pages/settings";
 
 function App() {
   return (
